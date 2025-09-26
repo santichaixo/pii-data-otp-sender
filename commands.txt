@@ -1,0 +1,9 @@
+
+aws cognito-idp update-user-pool \
+  --user-pool-id ap-southeast-1_I1hNSLcye \
+  --lambda-config "CustomEmailSender={LambdaArn=arn:aws:lambda:ap-southeast-1:173296218497:function:cognito-send-otp-tigger-dev,LambdaVersion=V1_0},KMSKeyID=arn:aws:kms:ap-southeast-1:173296218497:key/6f8483eb-c2ae-414f-b266-c696fb14122b"
+
+
+
+
+
